@@ -3,15 +3,18 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   python:
+    timeout-minutes: 10
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
       - run: python -m compileall -q projects
       - run: find projects -name 'test_*.py' -print0 | xargs -0 -n1 python
       - name: Check project documentation headings
-        run: python -c "from pathlib import Path; required=['Project Description','Objective','Technologies Used','Requirements','Working Principle','Implementation','Execution Instructions','Circuit Diagram','Results and Output','Applications','Future Improvements']; files=list(Path('projects').rglob('README.md')); assert files and all(all(('## '+h) in p.read_text() for h in required) for p in files)"
+        run: python -c "from pathlib import Path; required=[Project
