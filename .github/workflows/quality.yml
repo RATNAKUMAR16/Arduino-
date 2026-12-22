@@ -33,7 +33,7 @@ jobs:
               missing = [heading for heading in required if f'## {heading}' not in text]
               if missing:
                   errors.append(f'{path}: missing {missing}')
-          assert not errors, '
+          assert not errors, '\\n'.join(errors)
 '.join(errors)
           print(f'Checked {len(files)} project README files')
           CHECK
