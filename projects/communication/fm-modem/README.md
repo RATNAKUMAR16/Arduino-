@@ -25,10 +25,10 @@ Run `python examples/demo.py`; run `python test_fm.py`.
 Not applicable: this is a complex-baseband mathematical simulation, not an RF transmitter/receiver circuit.
 
 ## Results and Output
-The demo compares recovered sample count with message length. Deviation and error depend on the chosen finite sequence; no RF result is claimed.
+The demo prints one estimate per adjacent sample pair. The first message sample is not recovered because no prior phase sample is provided. These are ideal software calculations, not RF measurements.
 
 ## Applications
 Studying phase accumulation, frequency deviation, and demodulation assumptions.
 
 ## Future Improvements
-Add noise, carrier recovery, and a normalized error analysis against known message samples.
+Add a known phase reference, noise, carrier recovery, and a normalized error analysis against known message samples.
