@@ -19,7 +19,7 @@ Python 3.10+; sample rate must exceed carrier frequency.
 The module returns time-domain samples and a moving-average envelope estimate.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_am.py`.
+Run `python examples/demo.py`; run `python tests/test_am.py`.
 
 ## Circuit Diagram
 Not applicable: this is a numerical baseband simulation, not an RF circuit.

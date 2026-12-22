@@ -1,7 +1,7 @@
 import importlib.util
 from pathlib import Path
 import unittest
-p=Path(__file__).parent/"src"/"modulation.py"; s=importlib.util.spec_from_file_location("modulation",p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)
+p=Path(__file__).resolve().parents[1]/"src"/"modulation.py"; s=importlib.util.spec_from_file_location("modulation",p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m)
 class ModulationTests(unittest.TestCase):
     def test_ideal_round_trip(self):
         for scheme,bits in (("BPSK","0101"),("QPSK","00110110")):

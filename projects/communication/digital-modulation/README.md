@@ -19,7 +19,7 @@ BPSK maps 0 to +1 and 1 to -1. QPSK maps bit pairs to four unit-energy points in
 The module validates bits, supports both mappings, and returns decoded bit strings.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_modulation.py`.
+Run `python examples/demo.py`; run `python tests/test_modulation.py`.
 
 ## Circuit Diagram
 Not applicable: symbols are complex numbers in software; there is no RF or modem circuit.

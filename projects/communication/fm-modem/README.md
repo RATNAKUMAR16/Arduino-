@@ -19,7 +19,7 @@ The phase increment is `2π(fc + kf*m[n])/fs`. The complex exponential preserves
 The functions validate rates and parameters, integrate phase, and estimate instantaneous frequency from complex samples.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_fm.py`.
+Run `python examples/demo.py`; run `python tests/test_fm.py`.
 
 ## Circuit Diagram
 Not applicable: this is a complex-baseband mathematical simulation, not an RF transmitter/receiver circuit.

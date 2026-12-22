@@ -19,7 +19,7 @@ Alarm turns on at or above `high` and turns off at or below `low`; between them,
 `monitor` validates `low < high` and returns one alarm state per input sample.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_monitor.py` for checks.
+Run `python examples/demo.py`; run `python tests/test_monitor.py` for checks.
 
 ## Circuit Diagram
 Not applicable: this repository processes provided values and does not connect to a sensor.

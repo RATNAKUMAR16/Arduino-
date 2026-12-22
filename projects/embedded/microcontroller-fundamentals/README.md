@@ -19,7 +19,7 @@ A pin configured as output may be set to low or high. Reads return the modeled l
 The `DigitalPin` class rejects writes before output mode and rejects non-binary levels.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_pin.py` for tests.
+Run `python examples/demo.py`; run `python tests/test_pin.py` for tests.
 
 ## Circuit Diagram
 Not applicable: no physical pin or wiring is used. Connect actual hardware only using the board manufacturer's electrical limits and documentation.

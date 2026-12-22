@@ -19,7 +19,7 @@ For the stated illustrative scale of 10 mV/°C and zero offset, `temperature_C =
 The module converts non-negative millivolts and classifies below/within/above a configured range.
 
 ## Execution Instructions
-Run `python examples/demo.py`; run `python test_temperature.py` for tests.
+Run `python examples/demo.py`; run `python tests/test_temperature.py` for tests.
 
 ## Circuit Diagram
 No hardware circuit is included. For a real sensor, follow its datasheet and validate the ADC reference, wiring, and calibration.
